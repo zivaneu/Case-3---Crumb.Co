@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+@import '../../vendor/livewire/flux/dist/flux.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/flux-pro/stubs/**/*.blade.php';
+@source '../../vendor/livewire/flux/stubs/**/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+@source '../../app/Livewire/**/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Playfair Display', Georgia, Cambria, serif;
+
+    /* Palet Utama: Ungu Pastel, Krem, & Abu */
+    --color-pastel-purple: #C7B5E8;
+    --color-pastel-purple-light: #EFEAF8;
+    --color-pastel-purple-soft: #DFD5F2;
+    --color-plum-ink: #35294A;
+    --color-plum-deep: #271E38;
+    --color-plum-accent: #8267B0;
+    --color-plum-accent-hover: #6E539B;
+
+    --color-cream: #FAF7F2;
+    --color-cream-light: #FDFBF7;
+    --color-cream-dark: #F0EAE0;
+
+    --color-ash: #F3F2F5;
+    --color-ash-dark: #E6E3EC;
+    --color-ash-border: #DCD8E3;
+    --color-ash-text: #6E6A78;
+
+    --color-card-white: #FFFFFF;
+
+    /* Alias kompatibilitas */
+    --color-dark-purple: #35294A;
+    --color-dark-purple-dark: #271E38;
+    --color-dark-purple-light: #4A3B63;
+    --color-beige: #C7B5E8;
+    --color-beige-hover: #B49EDD;
+    --color-beige-light: #EFEAF8;
+    --color-terracotta: #8267B0;
+    --color-terracotta-hover: #6E539B;
+    --color-terracotta-light: #EFEAF8;
+}
+
+[x-cloak] {
+    display: none !important;
+}
